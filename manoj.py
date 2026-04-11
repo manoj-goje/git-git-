@@ -8,4 +8,3 @@ while count>0:
 
 
 print(rev)
-
